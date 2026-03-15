@@ -1,4 +1,4 @@
-// Version 1.0.0 Release
+// Hotfix applied for version v1.0.1
 public class HelloApp{
 	public static void main(String[] args){
 		System.out.println("Hello World");
